@@ -2,6 +2,8 @@
 
 A financial management web application for managing accounts, transactions, and money transfers. Built with Next.js 16, React 19, and MUI v5.
 
+Built on a provided starter project. My part: the account drawer, account creation, money transfers, the transactions dashboard and the home dashboard. Each feature was specified first in [`specs/`](specs) and merged as [one pull request](https://github.com/goshazvir/advance/pulls?q=is%3Apr+is%3Amerged+author%3Agoshazvir).
+
 **Live Demo**: [advance-orpin.vercel.app](https://advance-orpin.vercel.app/home)
 
 ## Pages & User Flows
